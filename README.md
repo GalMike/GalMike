@@ -16,10 +16,6 @@
 - **Разработка:** code review, хранилище конфигурации, CI/CD с BSL Language Server и SonarQube.
 - **AI-инструменты:** статический анализ BSL и MCP-серверы для разработки на 1С, 1С-Напарник
 
-## Активность
-
-<img src="assets/activity.svg" width="100%" alt="Карта вкладов за год"/>
-
 ## Контрибьютор
 
 <!-- CONTRIBUTED_REPOS_START -->
