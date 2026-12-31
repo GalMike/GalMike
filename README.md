@@ -50,9 +50,9 @@
       Rust · <img src="https://img.shields.io/github/stars/Inkasor/zodchi?style=flat-square&label=%E2%AD%90&color=24292F" alt="звёзды"/>
     </td>
     <td width="420" valign="top">
-      <a href="https://github.com/GalMike/vanessa-bootstrap"><b>GalMike/vanessa-bootstrap</b></a><br/>
-      Шаблон правильной разработки на 1С (форк vanessa-opensource)<br/><br/>
-      <img src="https://img.shields.io/github/stars/GalMike/vanessa-bootstrap?style=flat-square&label=%E2%AD%90&color=24292F" alt="звёзды"/>
+      <a href="https://github.com/DitriXNew/EDT-MCP"><b>DitriXNew/EDT-MCP</b></a><br/>
+      MCP-сервер для работы AI-агентов с проектами 1С в EDT<br/><br/>
+      Java · <img src="https://img.shields.io/github/stars/DitriXNew/EDT-MCP?style=flat-square&label=%E2%AD%90&color=24292F" alt="звёзды"/>
     </td>
   </tr>
 </table>
