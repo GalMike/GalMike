@@ -45,11 +45,6 @@
   </tr>
   <tr>
     <td width="420" valign="top">
-      <a href="https://github.com/Inkasor/zodchi"><b>Inkasor/zodchi</b></a><br/>
-      Локальный помощник для Codex и Claude Code<br/><br/>
-      Rust · <img src="https://img.shields.io/github/stars/Inkasor/zodchi?style=flat-square&label=%E2%AD%90&color=24292F" alt="звёзды"/>
-    </td>
-    <td width="420" valign="top">
       <a href="https://github.com/DitriXNew/EDT-MCP"><b>DitriXNew/EDT-MCP</b></a><br/>
       MCP-сервер для работы AI-агентов с проектами 1С в EDT<br/><br/>
       Java · <img src="https://img.shields.io/github/stars/DitriXNew/EDT-MCP?style=flat-square&label=%E2%AD%90&color=24292F" alt="звёзды"/>
