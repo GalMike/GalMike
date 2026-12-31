@@ -20,7 +20,7 @@
 
 <!-- CONTRIBUTED_REPOS_START -->
 
-![Контрибьютор](https://img.shields.io/badge/%D0%BA%D0%BE%D0%BD%D1%82%D1%80%D0%B8%D0%B1%D1%8C%D1%8E%D1%82%D0%BE%D1%80%20%D0%B2-5%20%D0%BF%D1%80%D0%BE%D0%B5%D0%BA%D1%82%D0%B0%D1%85-blue)
+![Контрибьютор](https://img.shields.io/badge/%D0%BA%D0%BE%D0%BD%D1%82%D1%80%D0%B8%D0%B1%D1%8C%D1%8E%D1%82%D0%BE%D1%80%20%D0%B2-6%20%D0%BF%D1%80%D0%BE%D0%B5%D0%BA%D1%82%D0%B0%D1%85-blue)
 
 | Репозиторий | Описание | ⭐ | Язык |
 |---|---|--:|---|
@@ -28,7 +28,8 @@
 | [Regsorm/code-index-mcp](https://github.com/Regsorm/code-index-mcp) | Поиск по коду для ИИ-агентов: 32 инструмента MCP, индекс на... | 206 | Rust |
 | [yellow-hammer/mcp-1c-platform-tools](https://github.com/yellow-hammer/mcp-1c-platform-tools) | MCP-сервер расширения 1C: Platform Tools для AI-агентов VS C... | 48 | TypeScript |
 | [firstBitMarksistskaya/jenkins-lib](https://github.com/firstBitMarksistskaya/jenkins-lib) | Jenkins shared library для 1С:Предприятие 8 | 218 | Groovy |
-| [Inkasor/zodchi](https://github.com/Inkasor/zodchi) | Give Codex and Claude Code a local assistant. Zodchi prepare... | 54 | Rust |
+| [yellow-hammer/vscode-1c-platform-tools](https://github.com/yellow-hammer/vscode-1c-platform-tools) | Расширение Visual Studio Code (Cursor, Windsurf, VSCodium):... | 268 | TypeScript |
+| [Inkasor/zodchi](https://github.com/Inkasor/zodchi) | Give Codex and Claude Code a local assistant. Zodchi prepare... | 55 | Rust |
 
 <!-- CONTRIBUTED_REPOS_END -->
 
