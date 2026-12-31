@@ -16,42 +16,6 @@
 - **Разработка:** code review, хранилище конфигурации, CI/CD с BSL Language Server и SonarQube.
 - **AI-инструменты:** статический анализ BSL и MCP-серверы для разработки на 1С, 1С-Напарник
 
-## Pinned
-
-<table>
-  <tr>
-    <td width="420" valign="top">
-      <a href="https://github.com/itrous/bsl-analyzer"><b>itrous/bsl-analyzer</b></a><br/>
-      Анализатор кода BSL с поддержкой LSP<br/><br/>
-      Rust · <img src="https://img.shields.io/github/stars/itrous/bsl-analyzer?style=flat-square&label=%E2%AD%90&color=24292F" alt="звёзды"/>
-    </td>
-    <td width="420" valign="top">
-      <a href="https://github.com/Regsorm/code-index-mcp"><b>Regsorm/code-index-mcp</b></a><br/>
-      Поиск по коду для ИИ-агентов, разбирает выгрузки Конфигуратора и EDT<br/><br/>
-      Rust · <img src="https://img.shields.io/github/stars/Regsorm/code-index-mcp?style=flat-square&label=%E2%AD%90&color=24292F" alt="звёзды"/>
-    </td>
-  </tr>
-  <tr>
-    <td width="420" valign="top">
-      <a href="https://github.com/yellow-hammer/mcp-1c-platform-tools"><b>yellow-hammer/mcp-1c-platform-tools</b></a><br/>
-      MCP-сервер расширения 1C: Platform Tools для VS Code и Cursor<br/><br/>
-      TypeScript · <img src="https://img.shields.io/github/stars/yellow-hammer/mcp-1c-platform-tools?style=flat-square&label=%E2%AD%90&color=24292F" alt="звёзды"/>
-    </td>
-    <td width="420" valign="top">
-      <a href="https://github.com/firstBitMarksistskaya/jenkins-lib"><b>firstBitMarksistskaya/jenkins-lib</b></a><br/>
-      Jenkins shared library для 1С:Предприятие 8<br/><br/>
-      Groovy · <img src="https://img.shields.io/github/stars/firstBitMarksistskaya/jenkins-lib?style=flat-square&label=%E2%AD%90&color=24292F" alt="звёзды"/>
-    </td>
-  </tr>
-  <tr>
-    <td width="420" valign="top">
-      <a href="https://github.com/DitriXNew/EDT-MCP"><b>DitriXNew/EDT-MCP</b></a><br/>
-      MCP-сервер для работы AI-агентов с проектами 1С в EDT<br/><br/>
-      Java · <img src="https://img.shields.io/github/stars/DitriXNew/EDT-MCP?style=flat-square&label=%E2%AD%90&color=24292F" alt="звёзды"/>
-    </td>
-  </tr>
-</table>
-
 ## Активность
 
 <img src="assets/activity.svg" width="100%" alt="Карта вкладов за год"/>
