@@ -27,9 +27,9 @@
 | [itrous/bsl-analyzer](https://github.com/itrous/bsl-analyzer) | Анализатор кода BSL (1С:Предприятие) с поддержкой LSP. Напис... | 132 | Rust |
 | [Regsorm/code-index-mcp](https://github.com/Regsorm/code-index-mcp) | Поиск по коду для ИИ-агентов: 32 инструмента MCP, индекс на... | 206 | Rust |
 | [yellow-hammer/mcp-1c-platform-tools](https://github.com/yellow-hammer/mcp-1c-platform-tools) | MCP-сервер расширения 1C: Platform Tools для AI-агентов VS C... | 48 | TypeScript |
-| [firstBitMarksistskaya/jenkins-lib](https://github.com/firstBitMarksistskaya/jenkins-lib) | Jenkins shared library для 1С:Предприятие 8 | 218 | Groovy |
 | [yellow-hammer/vscode-1c-platform-tools](https://github.com/yellow-hammer/vscode-1c-platform-tools) | Расширение Visual Studio Code (Cursor, Windsurf, VSCodium):... | 268 | TypeScript |
-| [Inkasor/zodchi](https://github.com/Inkasor/zodchi) | Give Codex and Claude Code a local assistant. Zodchi prepare... | 55 | Rust |
+| [firstBitMarksistskaya/jenkins-lib](https://github.com/firstBitMarksistskaya/jenkins-lib) | Jenkins shared library для 1С:Предприятие 8 | 218 | Groovy |
+| [Inkasor/zodchi](https://github.com/Inkasor/zodchi) | Give Codex and Claude Code a local assistant. Zodchi prepare... | 56 | Rust |
 
 <!-- CONTRIBUTED_REPOS_END -->
 
